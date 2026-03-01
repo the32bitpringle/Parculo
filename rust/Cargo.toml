@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "parculo-coordinator",
+    "parculo-worker",
+    "parculo-sdk", "examples/pi-estimator-rust",
+]
+resolver = "2"
