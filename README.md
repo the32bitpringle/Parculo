@@ -39,7 +39,7 @@ With Parculo, developers can easily create and deploy distributed projects using
 ### Installation
 
 ```bash
-git clone https://github.com/yourusername/parculo.git
+git clone https://github.com/the32bitpringle/Parculo.git
 cd parculo
 ```
 
